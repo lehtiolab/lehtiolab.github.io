@@ -37,7 +37,19 @@ const News = () => {
 		{
 			date: '01.2026',
 			html: 'Check out our new <a href="https://www.biorxiv.org/content/10.64898/2026.01.20.700495v1" target="_blank" rel="noopener noreferrer">preprint</a> about proteomics of single-slide FFPE cancer biopsies!',
-		}
+		},
+		{
+			date: '10.2026',
+			html: 'Check out our new <a href="https://www.biorxiv.org/content/10.64898/2026.09.29.754980v1" target="_blank" rel="noopener noreferrer">preprint</a>! We show that RNA splicing factor mutations drive myeloid neoplasms by gradually "poisoning" entire protein complexes',
+		},
+		{
+			date: '11.2026',
+			html: 'Very happy to share that our work on triciribine (TCN) in acute lymphoblastic leukemia is now <a href="https://www.nature.com/articles/s41698-026-01736-z" target="_blank" rel="noopener noreferrer">published</a> in npj Precision Oncology!',
+		},
+		{
+			date: '11.2026',
+			html: 'LehtioLab participated in <a href="https://www.cancercoreeurope.eu/cce-summer-school-10-editions-connecting/" target="_blank" rel="noopener noreferrer">CCE Summer School</a> in the Algarve talking proteomics &amp; precision cancer medicine with young scientists and clinicians',
+		},
 	];
 
 	const sortedNews = [...news].sort((a, b) => parseFlexibleDate(b.date) - parseFlexibleDate(a.date));

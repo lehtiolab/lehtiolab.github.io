@@ -1,38 +1,151 @@
-.my-carousel .slider-wrapper, .my-carousel div, .my-carousel div li {
-  height: calc(100vh - 200px);
-}
+$blue: #54b3d6;
 
-.my-carousel .slider-wrapper .carousel-image {
+.carousel-frame {
+  position: relative;
   height: 100%;
-  object-fit: cover !important;
+  background: #17303b;
 }
 
-.my-carousel .thumbs-wrapper, .my-carousel .thumbs-wrapper ul {
-  margin: 0px !important;
-  height: 100px !important;
+.carousel-loader {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
 }
 
-.my-carousel .thumb {
-  border: none !important;
-  padding: 0px !important;
-  margin: 0px !important;
-  margin-right: 2px !important;
-  overflow: unset !important;
+.my-carousel {
+  display: flex;
+  flex-direction: column;
   height: 100%;
-  width: 20% !important;
-}
 
-.my-carousel .thumbs-wrapper .thumb img {
-  height: 100%;
-  object-fit: cover;
-}
+  .carousel.carousel-slider {
+    flex: 1;
+    min-height: 0;
+  }
 
-.my-carousel .thumb:hover {
-  opacity: 0.7;
-}
-
-@media (max-width: 1300px) {
-  .my-carousel .slider-wrapper, .my-carousel div, .my-carousel div li {
+  .slider-wrapper,
+  .slider,
+  .slide {
     height: 100%;
+  }
+
+  .carousel-list {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: -30px;
+      background: var(--slide) center / cover;
+      filter: blur(20px) brightness(0.6);
+    }
+  }
+
+  .slide .carousel-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .carousel.carousel-slider .control-arrow {
+    top: 50%;
+    bottom: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin: 0 0.75rem;
+    padding: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 1;
+    transform: translateY(-50%);
+
+    &:hover {
+      background: rgba(0, 0, 0, 0.75);
+    }
+
+    &:focus-visible {
+      outline: 3px solid white;
+    }
+  }
+
+  .thumbs-wrapper {
+    margin: 0.6rem 1rem;
+  }
+
+  .thumbs {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .thumb {
+    flex: none;
+    height: 56px;
+    padding: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    opacity: 0.65;
+    cursor: pointer;
+
+    &.selected,
+    &:hover {
+      border: 2px solid $blue;
+      padding: 0;
+      opacity: 1;
+    }
+
+    &:focus-visible {
+      outline: 2px solid white;
+      opacity: 1;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+.carousel-toggle {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.75);
+  }
+
+  &:focus-visible {
+    outline: 3px solid white;
+  }
+}
+
+@media (max-width: 800px) {
+  .my-carousel .thumbs-wrapper {
+    display: none;
   }
 }
