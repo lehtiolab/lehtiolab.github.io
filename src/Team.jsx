@@ -1,5 +1,6 @@
 import React, {useState, useEffect} from "react";
 import { members } from "./assets/data/members";
+import  alumni  from "./assets/data/alumni";
 import {roleIconAssign} from "./assets/data/membersRoleIcons";
 import PieChart from "./PieChart";
 import { sections } from "./assets/data/membersRoleIcons";
@@ -258,11 +259,7 @@ const TEAM_COLORS = {
 			<div className="alumni">
 				<h3 className="text-3xl"> Alumni </h3>
 				<div>
-					Elena Panizz, Yan Zhou, Yafeng Zhu, Taner Arslan, Nate Vacanti, Matthias Stahl, Kaveh Goudarzi, Jürgen Eirich, Hillevi Andersson-Sand, 
-					Fabio Socciarelli, Elena Kunold, Sara Ståhl, Psa Perez-Bercoff, Oliver Frings, Nina Lagerquist, Mohammad Pirmoradian, Lyris Godoy, 
-					Luigi de Petris, Lingie Tao, Lina Hultin-Rosenberg, Kristian Björnstad, Kie Kasuga, Kaveh Moazemi, Kannan Sampath, Johnathon Andersson, 
-					Johan Lengquist, Jessie Dahlström, Hitoshi Takahashi, Hasan Bhuiyan, Hanna Kjellin, Gianluca Maddalo, Freddy Cliquet, Erik Fredlund, 
-					Davide Tamburro, Anna Lindahl, Anders Nordström, Alejandro Woodbridge, Alar Aab, Konstantin Barylyuk, Maria Pernemalm, Nidhi Sharma
+					{alumni.join(', ')}
 				</div>
 			</div>
 		</div>

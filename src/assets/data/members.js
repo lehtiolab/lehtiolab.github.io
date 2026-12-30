@@ -3,7 +3,6 @@ import aliRazzak from './../img/team/aliRazzak.webp';
 import eduardoAraujo from './../img/team/eduardoAraujo.webp';
 import olenaBerkovska from './../img/team/olenaBerkovska.webp';
 import rozbehJafar from './../img/team/rozbehJafar.webp';
-import isabelleLeo from './../img/team/isabelleLeo.png';
 import davidTamborero from './../img/team/davidTamborero.webp';
 import nooraSissala from './../img/team/nooraSissala.webp';
 import xiaofangCao from './../img/team/xiaofangCao.webp';
@@ -18,7 +17,6 @@ import mahshidZarrineh from './../img/team/mahshidZarrineh.webp';
 import yanboPan from './../img/team/yanboPan.webp';
 import markusJonsson from './../img/team/markusJonsson.webp';
 import janneLehtio from './../img/team/janneLehtio.webp';
-import harisBabacic from './../img/team/harisBabacic.webp';
 import soumitraMarathe from './../img/team/soumitraMarathe.webp';
 import lauraGheorghe from './../img/team/lauraGheorghe.webp';
 import xeniaVillalobos from './../img/team/xeniaVillalobos.webp'
@@ -26,7 +24,6 @@ import yaroslavKaminskiy from './../img/team/yaroslavKaminskiy.webp';
 import georgiosMermelekas from './../img/team/georgiosMermelekas.webp';
 import mahnazNikpour from './../img/team/mahnazNikpour.webp';
 import lauraLevi from './../img/team/lauraLevi.webp';
-import ghazalehAssadi from './../img/team/ghazalehAssadi.webp';
 import dmitriiRudakovskii from './../img/team/dmitriiRudakovskii.webp';
 import amareWolide from './../img/team/amareWolide.webp';
 import koviGovindarajan from './../img/team/koviGovindarajan.webp';
@@ -40,13 +37,14 @@ import albertoArenas from './../img/team/albertoArenas.png';
 import alexandraArgyriou from './../img/team/alexandraArgyriou.png';
 import felixManske from './../img/team/felixManske.png';
 import quentinGlaziou from './../img/team/quentinGlaziou.png';
+import patrickMartin from './../img/team/patrickMartin.png';
 
 
 /*
 The role of a member determines their appearance, followed by who has been the longest, & then finally alphabetically
 
 name is the members first and last name
-role is the type of role can be: "leader", "principal investigator", "postdoc", "staff", "phd", "student"
+role is the type of role can be: "leader", "principal investigator", "postdoc", "staff", "phd", "student", "programmer", "research", "alumni"
 	Note: The role can also determine the icon (given we implemented it)
 title is their actual job title
 email is their prefered email (ideally collected from https://docs.google.com/spreadsheets/d/185U2WFq2y5yZaBxg6mahq8_zeGod9okXH0BbNoy_lbM/edit#gid=0)
@@ -204,38 +202,6 @@ export const members = [
 		orcid:"https://orcid.org/0009-0002-1736-9114"
 	},
 	{
-		name: "Ghazaleh Assadi",
-		role: "staff",
-		title: "PMSC Team Coordinator",
-		email: "",
-		github: "",
-		kiLink: "https://ki.se/en/people/ghazaleh-assadi",
-		linkedIn: "https://www.linkedin.com/in/ghazaleh-aida-assadi-9048532a/",
-		yearStarted: "2017",
-		active: 1,
-		team: "Admin/ClinProt",
-		bg: "admin",
-		pictureLink :  ghazalehAssadi,
-		googleScholar: "https://scholar.google.com/citations?user=5HELRVMAAAAJ&hl=en",
-		orcid:"https://orcid.org/0000-0002-3723-9141"
-	},
-	{
-		name: "Haris Babacic",
-		role: "postdoc",
-		title: "Post-Doctoral Researcher",
-		email: "haris.babacic@ki.se",
-		github: "",
-		kiLink: "https://ki.se/people/haris-babacic",
-		linkedIn: "https://www.linkedin.com/in/harisbabacic/",
-		yearStarted: "2018",
-		active: 1,
-		team: "Applied proteomics",
-		bg: "appliedProteomics",
-		pictureLink :  harisBabacic,
-		googleScholar: "https://scholar.google.com/citations?user=1Y0NWRkAAAAJ&hl=en",
-		orcid:""
-	},
-	{
 		name: "Helena Bäckvall",
 		role: "staff",
 		title: "Scientific coordinator",
@@ -282,22 +248,6 @@ export const members = [
 		pictureLink :  ioannisSiavelis,
 		googleScholar: "",
 		orcid:"https://orcid.org/0009-0000-0758-8140"
-	},
-	{
-		name: "Isabelle Leo",
-		role: "student",
-		title: "PhD Student",
-		email: "isabelle.leo@ki.se",
-		github: "",
-		kiLink: "",
-		linkedIn: "",
-		yearStarted: "2021",
-		active: 1,
-		team: "Childhood cancer",
-		bg: "childhoodCancer",
-		pictureLink :  isabelleLeo,
-		googleScholar: "",
-		orcid:""
 	},
 	{
 		name: "Janne Lehtiö",
@@ -857,7 +807,7 @@ export const members = [
 		googleScholar: "",
 		orcid:"https://orcid.org/0000-0001-6509-2063"
 	},
-		{
+	{
 		name: "Quentin Glaziou",
 		role: "postdoc",
 		title: "Post-Doctoral Researcher",
@@ -870,6 +820,22 @@ export const members = [
 		team: "Childhood cancer",
 		bg: "childhoodCancer",
 		pictureLink : quentinGlaziou,
+		googleScholar: "",
+		orcid:""
+	},
+	{
+		name: "Patrick Martin",
+		role: "programmer",
+		title: "Software Developer",
+		email: "patrick.martin@ki.se",
+		github: "",
+		kiLink: "https://ki.se/en/people/patrick-martin",
+		linkedIn: "",
+		yearStarted: "2025",
+		active: 1,
+		team: "Proteomics Methods",
+		bg: "proteomicsMethod",
+		pictureLink : patrickMartin,
 		googleScholar: "",
 		orcid:""
 	},
