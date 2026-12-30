@@ -273,5 +273,38 @@ export const publications =
         "publicationDate": "18/02/2024",
         "publicationImage": "/rozbeh_reports.png",
         "publicationLink": "https://doi.org/10.1038/s41598-024-54400-6",
-    }
+    },
+
+    {
+        "publicationTitle": "Comparative evaluation of Olink Explore 3072 and mass spectrometry with peptide fractionation for plasma proteomics",
+        "publicationJournal": "Communications Chemistry",
+        "publicationAuthors": ["*Noora Sissala", "*Haris Babačić", "*Isabelle Rose Leo", "*Xiaofang Cao", "*Jenny Forshed", "Lars E. Eriksson", "*Janne Lehtiö", "Claudia Fredolini", "Mikael Åberg", "Maria Pernemalm"],
+        "publicationDate": "04/11/2025",
+        "publicationImage": "/noora_commschem.png",
+        "publicationLink": "https://doi.org/10.1038/s42004-025-01753-2",
+    },
+    {
+        "publicationTitle": "In-depth patient-specific analysis of tumor heterogeneity in melanoma brain metastasis: Insights from spatial transcriptomics and multi-region bulk sequencing",
+        "publicationJournal": "Translational Oncology",
+        "publicationAuthors": ["*Nidhi Sharma", "Jana Rájová", "*Georgios Mermelekas", "Kim Thrane", "Joakim Lundeberg", "Alia Shamikh", "Sofi Vikström", "*Haris Babačić", "Margret Jensdottir", "*Janne Lehtiö", "Maria Pernemalm", "Hanna Eriksson"],
+        "publicationDate": "15/07/2025",
+        "publicationImage": "/nidhi_transloncol.png",
+        "publicationLink": "https://doi.org/10.1016/j.tranon.2025.102468",
+    },
+    {
+        "publicationTitle": "Functional proteoform group deconvolution reveals a broader spectrum of ibrutinib off-targets",
+        "publicationJournal": "Nature Communications",
+        "publicationAuthors": ["*Isabelle Rose Leo", "Elena Kunold", "Anastasia Audrey", "Marianna Tampere", "Jürgen Eirich", "*Janne Lehtiö", "*Rozbeh Jafari"],
+        "publicationDate": "25/02/2025",
+        "publicationImage": "/isabelle_natcomm.png",
+        "publicationLink": "https://doi.org/10.1038/s41467-024-54654-8",
+    },
+    {
+        "publicationTitle": "Functional-proteomics-based investigation of the cellular response to farnesyltransferase inhibition in lung cancer",
+        "publicationJournal": "iScience",
+        "publicationAuthors": ["*Yanbo Pan", "*Olena Berkovska", "*Soumitra Marathe", "*Georgios Mermelekas", "Greta Gudoityte", "*Amare D. Wolide", "Taner Arslan", "Brinton Seashore-Ludlow", "*Janne Lehtiö", "*Lukas M. Orre"],
+        "publicationDate": "21/01/2025",
+        "publicationImage": "/yanbo_iscience.png",
+        "publicationLink": "https://doi.org/10.1016/j.isci.2025.111864",
+    },
 ]
